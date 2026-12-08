@@ -1,0 +1,26 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Embeddings and model weights
+*.npz
+*.pt
+*.pth
+*.pkl
+*.joblib
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+
+# Cache
+.cache/

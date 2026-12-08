@@ -1,0 +1,587 @@
+{
+  "generated_at_utc": "2026-11-24T14:12:22.517230+00:00",
+  "inputs": {
+    "files_sha256": {
+      "documents_catalog.csv": "81f057312605351d467afc9162fca726d9f792764a86b47a5f2adfecbc4dad74",
+      "kz_laws_crawler/scripts/data/raw/zan/879/rus/latest/page_1.json": "a973ba1da6df975311eb99a2d00a6adb253c7bde0d82761391e120d023ee0582",
+      "kz_laws_crawler/scripts/data/parsed/zan/879/rus/latest/doc.json": "2e3d4ab7f061a320940f1bf3ee98c1d9cdd99e37f2a06030bf595c9484005413",
+      "kz_laws_crawler/scripts/data/chunks/zan/879/rus/latest/chunks.jsonl": "e71d47b29dd8da2a4d4e15d86edcd4f906aca6597fc00b756f2f6e5fbfda0d25",
+      "kz_laws_crawler/scripts/data/raw/zan/879/kaz/latest/page_1.json": "d0682d9d6b47674c120a53375f7f20554d48af53dab9c80c31b73a709824a06d",
+      "kz_laws_crawler/scripts/data/parsed/zan/879/kaz/latest/doc.json": "e4703e75644a3cd2ca42db05170141c5a9df553f74f59fb959b167a2dfd76be2",
+      "kz_laws_crawler/scripts/data/chunks/zan/879/kaz/latest/chunks.jsonl": "071162f72c5730f2cd52ee741e4595bcab572ee2a03baa9c960bd2f0be5207f2",
+      "kz_laws_crawler/scripts/data/raw/zan/3559/rus/latest/page_1.json": "0338aedcfe56840c21405691f7fb66c33e75b33c309911c347177a2ee3ea56c2",
+      "kz_laws_crawler/scripts/data/parsed/zan/3559/rus/latest/doc.json": "d3360ba6e42292362403c82a683722cb4b1d84d3d96f4d527296ea29ede8509c",
+      "kz_laws_crawler/scripts/data/chunks/zan/3559/rus/latest/chunks.jsonl": "a2f72497608001c10dcd70e4fee962b98c3dde663b6c596302dff943c05700a6",
+      "kz_laws_crawler/scripts/data/raw/zan/3559/kaz/latest/page_1.json": "a12d7d71e8bcbac39e71a9db0448f88f9103e1b844e15386eabe3207c84de63e",
+      "kz_laws_crawler/scripts/data/parsed/zan/3559/kaz/latest/doc.json": "5ad99dcbb4bf7609880f05ebe758d9d2fa97e79b45041a78abcbeb77a28fd4e0",
+      "kz_laws_crawler/scripts/data/chunks/zan/3559/kaz/latest/chunks.jsonl": "e028d698d6957f9015fdddc0c8eec8470fef7d1c850cbd18c003f8fb7191ae96",
+      "kz_laws_crawler/scripts/data/raw/zan/81097/rus/latest/page_1.json": "182467dec7d9fee5bc88c8acf65bb219f2c9f0ad1fa2390496112afe041c839e",
+      "kz_laws_crawler/scripts/data/parsed/zan/81097/rus/latest/doc.json": "db91fcf60f208d893176d3edad99c5cc3cff98f46af4b045b7992406a5d84900",
+      "kz_laws_crawler/scripts/data/chunks/zan/81097/rus/latest/chunks.jsonl": "f0e61032a2bda0ace0b87c861800f26e821aa9b3bb73f240f18f336252505986",
+      "kz_laws_crawler/scripts/data/raw/zan/81097/kaz/latest/page_1.json": "da9b818abb7ac4b629c52b65ca94801efa60a60560344733ac884fd4a3c29762",
+      "kz_laws_crawler/scripts/data/parsed/zan/81097/kaz/latest/doc.json": "45a2f026dc30bd0533352626f6e05ef8c5eca2845e812ab9353e6960046b01d1",
+      "kz_laws_crawler/scripts/data/chunks/zan/81097/kaz/latest/chunks.jsonl": "f3f1f0b92de282bf704a3552715fdeed6cb6582eb93b5e388561bbd4751ea6c0",
+      "kz_laws_crawler/scripts/data/raw/zan/81245/rus/latest/page_1.json": "d788b558c80e1e65c90606d3dcadf31028d8da0d17246a37a000a0a595de2c95",
+      "kz_laws_crawler/scripts/data/parsed/zan/81245/rus/latest/doc.json": "22785fd2358356a92d4d231113af4b496bc634d3813ef215ff76204b999e8343",
+      "kz_laws_crawler/scripts/data/chunks/zan/81245/rus/latest/chunks.jsonl": "f361b4e710b34d217b5561d8dadb354b6382f6c5320c546e16b38074dee5813b",
+      "kz_laws_crawler/scripts/data/raw/zan/81245/kaz/latest/page_1.json": "323aee7e0f0322b21fd4a8257a3e31da92969ba556d6894c1ca01d831792c270",
+      "kz_laws_crawler/scripts/data/parsed/zan/81245/kaz/latest/doc.json": "33bd3d2b05cd735c7036e24a4bae1bc302e6fe7d034778bd35c802ea2fd62394",
+      "kz_laws_crawler/scripts/data/chunks/zan/81245/kaz/latest/chunks.jsonl": "f7a120bf54a35d341b76f3d0d0487e6f378eb25714efd7fe879e7f210c0bdbbd",
+      "kz_laws_crawler/scripts/data/raw/zan/95666/rus/latest/page_1.json": "9359969ccf261dbefa2e9b9859bcfa6edbc4e4377470c84fe2563f0db2fe19bc",
+      "kz_laws_crawler/scripts/data/parsed/zan/95666/rus/latest/doc.json": "48b9e99472f255da67f893a185d69a79fda2e0cefd5394cd7e4b41908879cc61",
+      "kz_laws_crawler/scripts/data/chunks/zan/95666/rus/latest/chunks.jsonl": "e086362a4bd8026f7690f65c8a3847829f96e912c2f40553ee91e17889da4d20",
+      "kz_laws_crawler/scripts/data/raw/zan/95666/kaz/latest/page_1.json": "624189c36f6bf974ed9845ad1f06d620a106150786de255221175673fe1dd33d",
+      "kz_laws_crawler/scripts/data/parsed/zan/95666/kaz/latest/doc.json": "a17967c03d50be3d3012138089764572aa4ae15052838c6c149e1faa21fc66f0",
+      "kz_laws_crawler/scripts/data/chunks/zan/95666/kaz/latest/chunks.jsonl": "adf08bbff33f23d3964b3f641fc7750c00114c2ff1b63d11c0cd02b34beb799d",
+      "kz_laws_crawler/scripts/data/raw/zan/212543/rus/latest/page_1.json": "b49b5cedc228da899a74d1f8723bafb894e302b7b3aaa537398dab6b2e5b17b7",
+      "kz_laws_crawler/scripts/data/parsed/zan/212543/rus/latest/doc.json": "f157d39006d96f9f8123a680fdb05085bc15bca7e0bf18d9b3c3925c538e1647",
+      "kz_laws_crawler/scripts/data/chunks/zan/212543/rus/latest/chunks.jsonl": "cce48df0951327350dece2425bd03ef0bf2213c7b86d4be4bafecc620a633c4c",
+      "kz_laws_crawler/scripts/data/raw/zan/212543/kaz/latest/page_1.json": "b17d1e3c10e679d73a66786b50e698d802f4d5a191da9cf0b3e3bd0775b41493",
+      "kz_laws_crawler/scripts/data/parsed/zan/212543/kaz/latest/doc.json": "dd4900598f929169fa0ea9b1290bc99075452a2ca179549d7420783a61e8a771",
+      "kz_laws_crawler/scripts/data/chunks/zan/212543/kaz/latest/chunks.jsonl": "f8472c6385238164e0cdc32819c6fc62ffda58d0be2b904895fab2177466307f"
+    },
+    "selected_point_payloads_sha256": "4f8339a83ee3d7871233a775a6f79a3e18c001d42f8cdcd6a1ecef70b5923873",
+    "qdrant_read_only": {
+      "exact_count_before": 21810,
+      "exact_count_after": 21810,
+      "requests": {
+        "/points/count": 2,
+        "/points/scroll": 43
+      },
+      "matched_source_payloads": 21810,
+      "collection": "kz_laws_chunks_hybrid",
+      "vectors_read": false,
+      "selected_point_payloads_sha256": "4f8339a83ee3d7871233a775a6f79a3e18c001d42f8cdcd6a1ecef70b5923873",
+      "checked_at_utc": "2026-11-24T14:02:49.717803+00:00",
+      "preprocessing_input": "Matching local payloads, identical by SHA-256 to all points extracted from Qdrant."
+    },
+    "counts_from_catalog_by_doc_lang": {
+      "212543/kaz": 5013,
+      "212543/rus": 5210,
+      "3559/kaz": 895,
+      "3559/rus": 896,
+      "81097/kaz": 862,
+      "81097/rus": 925,
+      "81245/kaz": 2550,
+      "81245/rus": 2621,
+      "879/kaz": 529,
+      "879/rus": 533,
+      "95666/kaz": 886,
+      "95666/rus": 890
+    }
+  },
+  "counts": {
+    "input": 21810,
+    "retained": 20580,
+    "dropped": 1230,
+    "all_retained": {
+      "rows": 20580,
+      "actual_pct": 100.0,
+      "language": {
+        "kaz": 10073,
+        "rus": 10507
+      },
+      "class": {
+        "administrative": 4708,
+        "civil": 2768,
+        "criminal": 1555,
+        "labor": 1707,
+        "tax": 9842
+      },
+      "class_language": {
+        "administrative/kaz": 2287,
+        "administrative/rus": 2421,
+        "civil/kaz": 1382,
+        "civil/rus": 1386,
+        "criminal/kaz": 730,
+        "criminal/rus": 825,
+        "labor/kaz": 854,
+        "labor/rus": 853,
+        "tax/kaz": 4820,
+        "tax/rus": 5022
+      },
+      "document_language": {
+        "212543/kaz": 4820,
+        "212543/rus": 5022,
+        "3559/kaz": 865,
+        "3559/rus": 866,
+        "81097/kaz": 730,
+        "81097/rus": 825,
+        "81245/kaz": 2287,
+        "81245/rus": 2421,
+        "879/kaz": 517,
+        "879/rus": 520,
+        "95666/kaz": 854,
+        "95666/rus": 853
+      }
+    },
+    "splits": {
+      "train": {
+        "rows": 14406,
+        "actual_pct": 70.0,
+        "language": {
+          "kaz": 7042,
+          "rus": 7364
+        },
+        "class": {
+          "administrative": 3295,
+          "civil": 1937,
+          "criminal": 1090,
+          "labor": 1195,
+          "tax": 6889
+        },
+        "class_language": {
+          "administrative/kaz": 1601,
+          "administrative/rus": 1694,
+          "civil/kaz": 967,
+          "civil/rus": 970,
+          "criminal/kaz": 504,
+          "criminal/rus": 586,
+          "labor/kaz": 597,
+          "labor/rus": 598,
+          "tax/kaz": 3373,
+          "tax/rus": 3516
+        },
+        "document_language": {
+          "212543/kaz": 3373,
+          "212543/rus": 3516,
+          "3559/kaz": 605,
+          "3559/rus": 605,
+          "81097/kaz": 504,
+          "81097/rus": 586,
+          "81245/kaz": 1601,
+          "81245/rus": 1694,
+          "879/kaz": 362,
+          "879/rus": 365,
+          "95666/kaz": 597,
+          "95666/rus": 598
+        }
+      },
+      "validation": {
+        "rows": 3087,
+        "actual_pct": 15.0,
+        "language": {
+          "kaz": 1514,
+          "rus": 1573
+        },
+        "class": {
+          "administrative": 706,
+          "civil": 415,
+          "criminal": 232,
+          "labor": 257,
+          "tax": 1477
+        },
+        "class_language": {
+          "administrative/kaz": 343,
+          "administrative/rus": 363,
+          "civil/kaz": 207,
+          "civil/rus": 208,
+          "criminal/kaz": 113,
+          "criminal/rus": 119,
+          "labor/kaz": 127,
+          "labor/rus": 130,
+          "tax/kaz": 724,
+          "tax/rus": 753
+        },
+        "document_language": {
+          "212543/kaz": 724,
+          "212543/rus": 753,
+          "3559/kaz": 130,
+          "3559/rus": 131,
+          "81097/kaz": 113,
+          "81097/rus": 119,
+          "81245/kaz": 343,
+          "81245/rus": 363,
+          "879/kaz": 77,
+          "879/rus": 77,
+          "95666/kaz": 127,
+          "95666/rus": 130
+        }
+      },
+      "test": {
+        "rows": 3087,
+        "actual_pct": 15.0,
+        "language": {
+          "kaz": 1517,
+          "rus": 1570
+        },
+        "class": {
+          "administrative": 707,
+          "civil": 416,
+          "criminal": 233,
+          "labor": 255,
+          "tax": 1476
+        },
+        "class_language": {
+          "administrative/kaz": 343,
+          "administrative/rus": 364,
+          "civil/kaz": 208,
+          "civil/rus": 208,
+          "criminal/kaz": 113,
+          "criminal/rus": 120,
+          "labor/kaz": 130,
+          "labor/rus": 125,
+          "tax/kaz": 723,
+          "tax/rus": 753
+        },
+        "document_language": {
+          "212543/kaz": 723,
+          "212543/rus": 753,
+          "3559/kaz": 130,
+          "3559/rus": 130,
+          "81097/kaz": 113,
+          "81097/rus": 120,
+          "81245/kaz": 343,
+          "81245/rus": 364,
+          "879/kaz": 78,
+          "879/rus": 78,
+          "95666/kaz": 130,
+          "95666/rus": 125
+        }
+      }
+    }
+  },
+  "cleaning": {
+    "removed": {
+      "212543/kaz": {
+        "no_lexical_text_after_cleanup": 6,
+        "service_only": 4,
+        "qdrant_repealed_hint": 1,
+        "exact_duplicate": 149,
+        "exact_duplicate_conflicting_labels": 33
+      },
+      "212543/rus": {
+        "no_lexical_text_after_cleanup": 6,
+        "exact_duplicate": 182
+      },
+      "3559/kaz": {
+        "excluded_fragment": 4,
+        "no_lexical_text_after_cleanup": 2,
+        "service_only": 6,
+        "exact_duplicate": 18
+      },
+      "3559/rus": {
+        "service_only": 6,
+        "qdrant_repealed_hint": 2,
+        "excluded_fragment": 4,
+        "exact_duplicate": 18
+      },
+      "81097/kaz": {
+        "service_only": 53,
+        "excluded_article_bilingual": 20,
+        "excluded_fragment": 12,
+        "qdrant_repealed_hint": 1,
+        "exact_duplicate": 43,
+        "exact_duplicate_conflicting_labels": 3
+      },
+      "81097/rus": {
+        "excluded_fragment": 13,
+        "excluded_article_bilingual": 20,
+        "service_only": 8,
+        "exact_duplicate": 58,
+        "exact_duplicate_conflicting_labels": 1
+      },
+      "81245/kaz": {
+        "excluded_fragment": 54,
+        "service_only": 97,
+        "no_lexical_text_after_cleanup": 9,
+        "excluded_article_bilingual": 92,
+        "qdrant_repealed_hint": 1,
+        "exact_duplicate_conflicting_labels": 3,
+        "exact_duplicate": 7
+      },
+      "81245/rus": {
+        "excluded_article_bilingual": 102,
+        "excluded_fragment": 62,
+        "service_only": 15,
+        "no_lexical_text_after_cleanup": 7,
+        "exact_duplicate": 14
+      },
+      "879/kaz": {
+        "service_only": 8,
+        "excluded_fragment": 2,
+        "excluded_article_bilingual": 1,
+        "no_lexical_text_after_cleanup": 1
+      },
+      "879/rus": {
+        "service_only": 9,
+        "no_lexical_text_after_cleanup": 1,
+        "excluded_article_bilingual": 1,
+        "excluded_fragment": 2
+      },
+      "95666/kaz": {
+        "excluded_fragment": 17,
+        "qdrant_repealed_hint": 1,
+        "excluded_article_bilingual": 3,
+        "service_only": 2,
+        "exact_duplicate": 6,
+        "exact_duplicate_conflicting_labels": 3
+      },
+      "95666/rus": {
+        "excluded_fragment": 18,
+        "excluded_article_bilingual": 3,
+        "service_only": 8,
+        "exact_duplicate_conflicting_labels": 1,
+        "exact_duplicate": 7
+      }
+    },
+    "removed_total_by_reason": {
+      "excluded_fragment": 188,
+      "service_only": 216,
+      "no_lexical_text_after_cleanup": 32,
+      "excluded_article_bilingual": 242,
+      "qdrant_repealed_hint": 6,
+      "exact_duplicate_conflicting_labels": 44,
+      "exact_duplicate": 502
+    },
+    "example_removed_ids": {
+      "excluded_fragment": [
+        "92029064951332818",
+        "142060493597154451",
+        "224522057180129525",
+        "331287051103553486",
+        "418070392626860184",
+        "468993335566509800",
+        "842161315041269729",
+        "924669678853000869",
+        "962614173611463429",
+        "1123184801877072460"
+      ],
+      "excluded_article_bilingual": [
+        "125625471120365008",
+        "215489044668217179",
+        "297160465713911850",
+        "354716882553184739",
+        "368339236544860300",
+        "420669176217912687",
+        "421534781204558320",
+        "443040961136236446",
+        "473846015685125717",
+        "496096759079335807"
+      ],
+      "service_only": [
+        "141753403904317697",
+        "165483803886344169",
+        "246606110242907638",
+        "298799521503555573",
+        "476770622921433320",
+        "588578557045435617",
+        "602866193445787547",
+        "662036650803802584",
+        "720549508814643354",
+        "760386750972475674"
+      ],
+      "no_lexical_text_after_cleanup": [
+        "301043011830072428",
+        "393734011835581605",
+        "634804423091118337",
+        "1699767158541662307",
+        "3009466116858659471",
+        "3043827727186708462",
+        "3484787092181134126",
+        "5681048133896852046",
+        "5851531972898081970",
+        "5874206299402131333"
+      ],
+      "qdrant_repealed_hint": [
+        "631225285541531557",
+        "2639297476799802313",
+        "2879783698462955660",
+        "6538464944671761417",
+        "13542447151295365702",
+        "15707261032583799628"
+      ],
+      "exact_duplicate": [
+        "575122783703990012",
+        "17246574781267160293",
+        "18410532205857992737",
+        "15242203478765135715",
+        "15208594938778654915",
+        "15497456865790920224",
+        "9281791778495259610",
+        "12736475985246686660",
+        "15173045980883753546",
+        "5763923313288578201"
+      ],
+      "exact_duplicate_conflicting_labels": [
+        "273669221234180159",
+        "828814912413833204",
+        "1950858119079959316",
+        "1951747720447514802",
+        "4180919530156521840",
+        "5841961831945402359",
+        "7913386026944887027",
+        "7982046042628969052",
+        "9343012067772583430",
+        "10523703467399976365"
+      ]
+    },
+    "line_edits_and_code_name_removals": {
+      "removed_code_name_occurrences": 95,
+      "service_markup": 9334,
+      "outside_article": 6056,
+      "excluded_markup": 384,
+      "excluded_marker": 138,
+      "editorial_marker": 1
+    },
+    "whole_articles_excluded_by_document": {
+      "212543": [],
+      "3559": [],
+      "81097": [
+        "130",
+        "197",
+        "219",
+        "240",
+        "241",
+        "293",
+        "337",
+        "393"
+      ],
+      "81245": [
+        "100",
+        "140",
+        "144",
+        "152",
+        "175-1",
+        "183",
+        "186",
+        "188",
+        "189",
+        "191",
+        "202",
+        "215",
+        "242",
+        "254",
+        "255",
+        "258",
+        "260",
+        "263",
+        "268",
+        "274",
+        "290",
+        "291",
+        "299",
+        "327",
+        "335",
+        "351",
+        "397",
+        "404",
+        "408-1",
+        "456-1",
+        "459",
+        "460",
+        "467",
+        "498",
+        "500",
+        "502",
+        "520",
+        "541",
+        "574",
+        "576",
+        "604",
+        "605",
+        "609",
+        "624",
+        "636",
+        "696",
+        "717",
+        "728",
+        "73-1",
+        "73-2",
+        "734",
+        "820",
+        "820-1",
+        "85",
+        "903",
+        "91",
+        "98"
+      ],
+      "879": [
+        "56"
+      ],
+      "95666": [
+        "191",
+        "197",
+        "199"
+      ]
+    }
+  },
+  "training_balance": {
+    "weight_formula": "train_rows / (number_of_classes * train_rows_of_class)",
+    "derived_from": "train only",
+    "train_class_counts": {
+      "administrative": 3295,
+      "civil": 1937,
+      "criminal": 1090,
+      "labor": 1195,
+      "tax": 6889
+    },
+    "class_weights": {
+      "administrative": 0.8744157814871016,
+      "civil": 1.4874548270521424,
+      "criminal": 2.643302752293578,
+      "labor": 2.4110460251046026,
+      "tax": 0.41823196400058066
+    },
+    "use": "Option for loss weighting during fitting. Do not resample validation or test.",
+    "comparison": "Compare weighted and unweighted baselines by validation macro-F1. Report precision, recall and F1 by class and evaluate per language. Use test for the selected configuration."
+  },
+  "grouping": {
+    "article_groups": 3707,
+    "components": 3588,
+    "largest_component_rows": 979,
+    "key": [
+      "doc_id",
+      "article"
+    ],
+    "no_language_in_group_key": true,
+    "split_ratios": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15
+    },
+    "seed": 20261124,
+    "optimization": "Greedy allocation and local improvement over whole connected components. Balances total, language, class, class/language and document/language."
+  },
+  "leakage_checks": {
+    "article_groups_across_splits": 0,
+    "normalized_exact_duplicates_in_dataset": 0,
+    "normalized_exact_duplicates_across_splits": 0,
+    "verified_near_pairs": 1380,
+    "near_pairs_across_splits": 0,
+    "ordinary_jaccard_pairs": 585,
+    "digits_masked_jaccard_pairs": 1378,
+    "near_definition": "Jaccard >= 0.82 on sets of 5-character shingles of NFKC casefolded tokens. Two complete prefix joins, verbatim and with digit runs masked. Union of both joins is grouped before allocation.",
+    "exact_definition": "NFKC casefolded Unicode alphanumeric tokens, collapsed spaces, punctuation ignored.",
+    "training_input": "Use only text as model input and label as target. Join splits.csv by id. Metadata columns and files are provenance."
+  },
+  "method": {
+    "source_alignment": "Full Qdrant payload hash checked against 12 local chunk files, then body substrings located in the HTML of the source version. Neighboring sections and ambiguous excerpts are filtered.",
+    "markup": "Remove article titles, editorial/structural nodes, and excluded fragments from mixed chunks. Drop whole articles if either language marks the article excluded, all Qdrant repeal-hint chunks, and chunks without remaining lexical text.",
+    "names": "Do not append metadata. Remove explicit names of the selected codes and full administrative code name variants. Keep ordinary legal terms, substantive source references, and numbers outside explicit metadata.",
+    "duplicates": "Deduplicate globally across labels and languages by exact normalized text. Drop every copy if normalized text has conflicting labels. Keep similar but nonidentical provisions together in one split."
+  },
+  "limitations": [
+    "Labels come from doc_id. Four classes each have one act, and civil uses two parts of one code. This is within-code evaluation and will not measure generalization to unseen acts. Source-native wording remains informative of code identity.",
+    "All 12 saved snapshots mark actualVersion=true and both metadata status fields new. Values refer to these snapshots, not a verification of current law. Per-provision commencement, expiry, suspended effect and pending amendments are not dated or inferred; the Tax Code metadata gives 2026-01-01, and most other actionDate values are absent.",
+    "Article translations are grouped via article number within a document. There is no paragraph-level translation alignment. Chunker creates flat point labels and some table/paragraph discontinuities. No whole article is recreated by concatenating Qdrant points.",
+    "Markup, anchored repeal stubs and repealed_hint are heuristic scope checks. Some hints refer to repeal of other instruments and are conservatively dropped. Legal force of every retained provision is not established.",
+    "Near-duplicate guarantee applies only to the stated threshold and functions. Paraphrases, semantic overlap, and translations under different article IDs may not be detected.",
+    "Administrative short title is also ordinary subject-matter wording. Source headings are removed, but generic in-text phrases and cross-references can remain.",
+    "Qdrant reads have no transaction snapshot. Result counts match before/after and every selected ID and payload is verified against the existing local source."
+  ],
+  "outputs": {
+    "dataset.csv": {
+      "bytes": 21587382,
+      "sha256": "b09358547a20f271db5dc9e16e4ac30b03c9d1c8fe4ac197c962b0706d412ddf"
+    },
+    "splits.csv": {
+      "bytes": 575941,
+      "sha256": "648852b9d6fd91d7b1a578093686d79097bd487cd36880d20174d5d7f1acfc41"
+    },
+    "documents_metadata.json": {
+      "bytes": 11200,
+      "sha256": "9abd95a6ef7afb387482127db517b599f67802228e6d8790fe30c9455c13d230"
+    }
+  }
+}

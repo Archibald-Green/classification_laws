@@ -1,0 +1,18 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+pymorphy3
+pymorphy3-dicts-ru
+nltk
+stanza
+tqdm
+wordcloud
+gensim
+jupyter
+ipywidgets
+
+# Additional experiments (pro.ipynb)
+torch
+seaborn
+sentence-transformers

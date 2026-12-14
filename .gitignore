@@ -1,26 +1,25 @@
-# Jupyter
+# Jupyter и Python
 .ipynb_checkpoints/
-
-# Python
 __pycache__/
 *.pyc
 
-# Virtual environment
-venv/
+# Локальное окружение и кэши
 .venv/
+venv/
+.env
+.vscode/
+.cache/
 
-# Embeddings and model weights
+# Артефакты экспериментов и результаты запусков
+/checkpoints/
+/runs/
+/trash/
 *.npz
 *.pt
 *.pth
 *.pkl
 *.joblib
 
-# Environment variables
-.env
-
-# IDE
-.vscode/
-
-# Cache
-.cache/
+# Модели для запуска ноутбука входят в репозиторий.
+!/models/**/*.pt
+!/models/**/*.joblib

@@ -1,0 +1,152 @@
+{
+  "format": 2,
+  "classes": [
+    "administrative",
+    "civil",
+    "criminal",
+    "labor",
+    "tax"
+  ],
+  "data_sha256": {
+    "dataset.csv": "3e7b3fa04244f75b1b99e7efd6da08bb6be145338b2a38a52df220f90704b046",
+    "splits.csv": "7138d955071da29600f14296e706b6c3c1c1c075d55b4a56d1db04f23e099bf4"
+  },
+  "model_files": {
+    "bow_kk.joblib": {
+      "size": 892193,
+      "sha256": "2c8f539ae8d76b75ac8d13d40c0cdd85b68a4d71b18a17280320be0c8ac1dde8"
+    },
+    "bow_ru.joblib": {
+      "size": 1055441,
+      "sha256": "2d91bc4037aa251726272bba3601c1a446241bcf81de8e0edd102a0225715626"
+    },
+    "char_ngram_kk.joblib": {
+      "size": 2022375,
+      "sha256": "516741c53dc06284eedfd42c65a779cd1374742797992ccd859d9c62494b1735"
+    },
+    "char_ngram_ru.joblib": {
+      "size": 1938711,
+      "sha256": "57f95d4e7fa609f40b46a8a149c2c7c53c3015453d76fa7fde36aa252bb17dae"
+    },
+    "context_kk.pt": {
+      "size": 200373,
+      "sha256": "ee43b9dacc45c3b399ec71bf537f5b7ee3b06f9c6c008533b34f83477b189bed"
+    },
+    "context_ru.pt": {
+      "size": 199989,
+      "sha256": "81b9cb34a31a0ae8577da86a651c371aa950b4f8989cb963438e4907c38d5357"
+    },
+    "ft_classifiers_kk.joblib": {
+      "size": 10685,
+      "sha256": "fcfa3b5bba9b3f11b82be5d29dc5e2eaaa785680102e30052fad55fb0f56fae8"
+    },
+    "ft_classifiers_ru.joblib": {
+      "size": 10685,
+      "sha256": "888ae1413c8c6839874f04f350e331792981ba90a576b3d4205df8f0b8c205fb"
+    },
+    "ft_kk_v2.model": {
+      "size": 25372199,
+      "sha256": "793ebdc2d1b0fee75e89e5fb4c58b22f8c852d5b4d82c23a947b8e7abc4bacb5",
+      "parts": 2
+    },
+    "ft_kk_v2.model.wv.vectors_ngrams.npy": {
+      "size": 120000128,
+      "sha256": "3577c0f1f9afe66e652b541140086661873ebeb95137905131432028c6b39232",
+      "parts": 5
+    },
+    "ft_ru_v2.model": {
+      "size": 26318392,
+      "sha256": "8496eb68b11d77698d063da52df5dc81704998538542a55402032e9169f0ad3e",
+      "parts": 2
+    },
+    "ft_ru_v2.model.wv.vectors_ngrams.npy": {
+      "size": 120000128,
+      "sha256": "f05c5b5f40c51520f2a98b93b36bf694b373b5be15943cb7455c22b1e2020156",
+      "parts": 5
+    },
+    "processed_train_kk.joblib": {
+      "size": 8215792,
+      "sha256": "e3bb4582bd5a6618fd6a336982b7d772a2569f175cc775afa458be8a6941286a"
+    },
+    "processed_train_ru.joblib": {
+      "size": 10787039,
+      "sha256": "5ce89f51795ea3718b5965c2da31064bfd1dee2795f31ae110e49302562fa5a9"
+    },
+    "processed_val_kk.joblib": {
+      "size": 3394511,
+      "sha256": "86f750e344d62348395b33583db7f7464906f8e5b698d9f1e654e99024b7c11f"
+    },
+    "processed_val_ru.joblib": {
+      "size": 4393354,
+      "sha256": "e385381bc357feaa385e29a3652c4ae673f445b883d7425048d36cefb9821860"
+    },
+    "tfidf_kk.joblib": {
+      "size": 329607,
+      "sha256": "dadfc20102c2c7fee9f2a21067aef00c1a4f9dc826e69ea2bcf3cb2b68872ef6"
+    },
+    "tfidf_ru.joblib": {
+      "size": 406615,
+      "sha256": "dccbe43239d2a4891754e8957376e400965b797bea9a18d728a00abde2a1bd37"
+    },
+    "unigram_kk.pt": {
+      "size": 203259,
+      "sha256": "828e683bd3478db23a8445733158aa77102c98e1d627f2ca15c7592984bcdae3"
+    },
+    "unigram_ru.pt": {
+      "size": 203003,
+      "sha256": "8e5f2fe8c3b9dd4507b03e731971c68cf8798507c2ba0398151b037365f72e9f"
+    },
+    "word_ngram_kk.joblib": {
+      "size": 2687111,
+      "sha256": "f4b1abd535101939d335f4969b37a34c7a005d6be54f990447b084049b2fddb4"
+    },
+    "word_ngram_ru.joblib": {
+      "size": 2994215,
+      "sha256": "17a7d9803f81d67a74e504b2dec385c20141256596d8a1d2913421e201e7d602"
+    }
+  },
+  "language_files": {
+    "stanza/kk/backward_charlm/oscar.pt": {
+      "size": 19637787,
+      "sha256": "7a9d868a678c624fb5d5972aa8d34e22e360bcd2183ae5aa924a69078cc61dfa"
+    },
+    "stanza/kk/forward_charlm/oscar.pt": {
+      "size": 19637786,
+      "sha256": "512b8698ce69066b7c01ed056d2bbeb6a26d61fe8310c7eeef6be978b31f51e2"
+    },
+    "stanza/kk/lemma/ktb_nocharlm.pt": {
+      "size": 2024473,
+      "sha256": "15cd71d38b9bca2452153c2e6a8d05fe92009c30cb951bc6f248a8fffed10971"
+    },
+    "stanza/kk/mwt/ktb.pt": {
+      "size": 552883,
+      "sha256": "2cd2a9e18f14515b45d20458979af0cc8fe9e94ea1f4204812042d462b3451f6"
+    },
+    "stanza/kk/pos/ktb_charlm.pt": {
+      "size": 35044797,
+      "sha256": "37dbb6eb748f735362ef106c3ad2d29b327fee4c7312e73da58423615278430d",
+      "parts": 2
+    },
+    "stanza/kk/pretrain/fasttext157.pt": {
+      "size": 185166299,
+      "sha256": "bf0ff72ec12e88b6ba36b786aee33b058683f3c790c8c8adbccbf738f808d3f4",
+      "parts": 8
+    },
+    "stanza/kk/tokenize/ktb_nocharlm.pt": {
+      "size": 633421,
+      "sha256": "ec106b8bea5217384da816027b6ec0fbd255b940c68fad1b87ba08973052d528"
+    },
+    "stanza/resources.json": {
+      "size": 543756,
+      "sha256": "f8eebdb790561144f7bf34b1d61eb1ff33019b7e3dcdd2cf236c6c0a40c574c7"
+    },
+    "stopwords/kazakh": {
+      "size": 3880,
+      "sha256": "a74c693991e04a54eec6a03dbc4338080fecb62ca2a087d62659fed71bbb6410"
+    },
+    "stopwords/russian": {
+      "size": 1235,
+      "sha256": "1743191192b4a4f77fcc216499455dc00c1b8626fdd407076a8deefff80e3d59"
+    }
+  }
+}

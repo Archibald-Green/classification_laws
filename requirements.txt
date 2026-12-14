@@ -1,18 +1,19 @@
-numpy
-pandas
-matplotlib
-scikit-learn
-pymorphy3
-pymorphy3-dicts-ru
-nltk
-stanza
-tqdm
-wordcloud
-gensim
-jupyter
-ipywidgets
+# Python 3.11
+--extra-index-url https://download.pytorch.org/whl/cpu
 
-# Additional experiments (pro.ipynb)
-torch
-seaborn
-sentence-transformers
+numpy==2.4.6
+pandas==3.1.1
+scipy==1.17.1
+scikit-learn==1.9.1
+joblib==1.6.0
+gensim==4.4.0
+torch==2.15.0+cpu ; platform_system == "Windows" or platform_system == "Linux"
+torch==2.15.0 ; platform_system == "Darwin"
+stanza==1.15.1
+pymorphy3==2.0.6
+pymorphy3-dicts-ru==2.4.417150.4580142
+matplotlib==3.11.2
+tqdm==4.70.1
+wordcloud==1.9.6
+ipykernel>=6,<8
+jupyterlab>=4,<5
